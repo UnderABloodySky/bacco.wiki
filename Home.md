@@ -62,9 +62,6 @@ Próximamente <img src="https://github.com/UnderABloodySky/bacco/blob/main/imgs/
 -**Vistas y esas cosas:**
 <img src="https://github.com/UnderABloodySky/bacco/blob/main/imgs/react-native.png" alt="react-native" width="200" height="200"/>
 
--**Otras tecnologías, deployment (_próximamente_) y bla:**
-<img src="https://github.com/UnderABloodySky/bacco/blob/main/imgs/docker.png" alt="docker" width="200" height="200"/>
-
 
 ## AGILE:
 - [backlog](https://trello.com/b/vpkGi2P9/baccos-scrum)
@@ -74,7 +71,7 @@ Próximamente <img src="https://github.com/UnderABloodySky/bacco/blob/main/imgs/
 
 ##PoC
 
-Se pide lograr que el escaner del disposito interprete una botella y reconozca que de que bebida se trata, registrar eso y encontrar recetas que coincidan con dicho ingrediente.
+Se pide lograr que el escaner del disposito interprete la etiqueta de una botella y reconozca que de que Bebida se trata, registrar eso y encontrar Recetas que coincidan con dicho Ingrediente.
 
 ##Entrega 1
 
